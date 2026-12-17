@@ -1,0 +1,169 @@
+:root {
+  --indigo: #2b2a5c;
+  --coral: #e4572e;
+  --cream: #fbf5ea;
+  --ink: #1d1c3a;
+  --muted: #55547a;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: Georgia, serif;
+}
+
+.library-container {
+  max-width: 1100px;
+}
+
+/* Header */
+.library-header {
+  background-color: var(--indigo);
+  color: #fff;
+  padding: 32px 0;
+}
+
+.stat-pill {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 14px 18px;
+}
+
+.stat-number {
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Search and filter */
+.search-input {
+  flex: 1 1 260px;
+  height: 46px;
+  border-radius: 12px;
+}
+
+.filter-btn {
+  border: 1px solid var(--indigo);
+  color: var(--indigo);
+  border-radius: 22px;
+}
+
+.filter-btn.active {
+  background-color: var(--indigo);
+  color: #fff;
+}
+
+/* Book card */
+.book-card {
+  background-color: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(43, 42, 92, 0.08);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+}
+
+.book-spine {
+  height: 10px;
+  background-color: var(--coral);
+}
+
+.book-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.book-category {
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* Category colors on the spine */
+.spine-Novel { background-color: #f2a541; }
+.spine-Self-help { background-color: var(--coral); }
+.spine-Programming { background-color: #5b5fc7; }
+.spine-Science { background-color: #2a9d8f; }
+.spine-History { background-color: #8d6e63; }
+.spine-Other { background-color: #9a9ab0; }
+
+/* Status */
+.status-badge {
+  align-self: flex-start;
+  margin-top: 8px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.status-available {
+  background-color: #d9f2e3;
+  color: #1f6b45;
+}
+
+.status-borrowed {
+  background-color: #fde3d9;
+  color: #a3361a;
+}
+
+/* Buttons */
+.btn {
+  min-height: 44px;
+  border-radius: 12px;
+}
+
+.btn-coral,
+.btn-coral:hover {
+  background-color: var(--coral);
+  color: #fff;
+}
+
+.btn-edit {
+  border: 1px solid var(--indigo);
+  color: var(--indigo);
+}
+
+.btn-delete {
+  border: 1px solid #a3361a;
+  color: #a3361a;
+}
+
+/* Messages */
+#message {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 32px);
+  max-width: 400px;
+  z-index: 2000;
+}
+
+#message .alert {
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.alert-added {
+  background-color: #d9f2e3;
+  color: #0b3d2a;
+  border-color: #9fd9b8;
+}
+
+.alert-updated {
+  background-color: #cfe8ff;
+  color: #0a2f55;
+  border-color: #9cc9f5;
+}
+
+.alert-deleted {
+  background-color: #fbd0d8;
+  color: #5c0f22;
+  border-color: #f29aab;
+}
